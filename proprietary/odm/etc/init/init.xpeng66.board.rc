@@ -1,0 +1,11 @@
+# Charger drivers depend on the ADSP, which starts during early-boot.
+on early-boot
+    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor_dlkm/lib/modules bm_adsp_ulog mmi_charger qti_glink_charger qpnp_adaptive_charge
+    write /sys/class/remoteproc/remoteproc0/recovery enabled
+    write /sys/class/remoteproc/remoteproc1/recovery enabled
+    write /sys/class/remoteproc/remoteproc2/recovery enabled
+    write /sys/class/remoteproc/remoteproc3/recovery enabled
+
+on property:sys.boot_completed=1
+    chmod 0664 /sys/class/power_supply/battery/device/force_charging_disable
+    chown system system /sys/class/power_supply/battery/device/force_charging_disable

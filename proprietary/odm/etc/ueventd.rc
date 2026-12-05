@@ -1,0 +1,10 @@
+# xpeng 6.6 (odm_b only): FastRPC device nodes of the 6.6 driver (M6 dsp-kernel frpc-adsprpc). The vendor
+# ueventd.rc only knows the legacy /dev/{a,s}dsprpc-smd names. Daemons: adsprpcd system/media,
+# audioadsprpcd media/media, sscrpcd (vendor.sensors) system/system, cdsprpcd system/system.
+/dev/fastrpc-adsp-secure   0664   system     media
+/dev/fastrpc-sdsp-secure   0660   system     system
+/dev/fastrpc-cdsp-secure   0660   system     system
+/dev/fastrpc-cdsp          0666   system     system
+# xpeng 6.6 M8 BT (6.6/port-notes/m8/bt.md): HS-UART of the QCA6490 (msm_geni_serial, alias hsuart0). The vendor
+# ueventd.rc has no rule; init.qcom.rc's on-boot chown only covers a node that exists before "on boot".
+/dev/ttyHS0                0660   bluetooth  net_bt

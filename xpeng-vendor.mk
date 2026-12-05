@@ -4318,3 +4318,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/xpeng/proprietary/odm/firmware/tm_novatek_ts_mp.bin:$(TARGET_COPY_OUT_ODM)/firmware/tm_novatek_ts_mp.bin \
     vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.rc \
     vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.gpu.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.gpu.rc
+
+PRODUCT_COPY_FILES += \
+    vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng.fingerprint.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng.fingerprint.rc \
+    vendor/motorola/xpeng/proprietary/odm/etc/permissions/xpeng-fingerprint.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/xpeng-fingerprint.xml \
+    vendor/motorola/xpeng/proprietary/odm/etc/xpeng-fingerprint-unavailable.xml:$(TARGET_COPY_OUT_ODM)/etc/xpeng-fingerprint-unavailable.xml \
+    vendor/motorola/xpeng/proprietary/odm/etc/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc \
+    vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.power.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.power.rc \
+    vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.board.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.board.rc
