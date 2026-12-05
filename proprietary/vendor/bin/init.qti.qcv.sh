@@ -19,11 +19,6 @@ if [ "$soc_id" -eq 415 ] || [ "$soc_id" -eq 439 ] || [ "$soc_id" -eq 456 ] ||
 elif [ "$soc_id" -eq 450 ]; then
     setprop ro.vendor.qti.soc_name shima
     setprop ro.vendor.qti.soc_model SM7350
-elif [ "$soc_id" -eq 475 ] || [ "$soc_id" -eq 499 ] ||
-     [ "$soc_id" -eq 497 ] || [ "$soc_id" -eq 498 ] ||
-     [ "$soc_id" -eq 515 ]; then
-    setprop ro.vendor.qti.soc_name yupik
-    setprop ro.vendor.qti.soc_model SM7325
 elif [ "$soc_id" -eq 575 ]; then
     setprop ro.vendor.qti.soc_name yupik
     setprop ro.vendor.qti.soc_model QCS5430
