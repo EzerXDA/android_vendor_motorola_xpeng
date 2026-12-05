@@ -1,0 +1,8 @@
+on post-fs
+    setprop ro.zygote.disable_gl_preload 1
+    mount none /odm/firmware/a660_sqe.fw /vendor/firmware_mnt/image/a660_sqe.fw bind
+    mount none /odm/lib64/fastrpc/libadsprpc.so /vendor/lib64/libadsprpc.so bind
+    mount none /odm/lib64/fastrpc/libcdsprpc.so /vendor/lib64/libcdsprpc.so bind
+    mount none /odm/lib64/fastrpc/libsdsprpc.so /vendor/lib64/libsdsprpc.so bind
+    mount none /odm/lib64/fastrpc/libadsp_default_listener.so /vendor/lib64/libadsp_default_listener.so bind
+    mount none /odm/lib64/fastrpc/libcdsp_default_listener.so /vendor/lib64/libcdsp_default_listener.so bind
