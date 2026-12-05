@@ -3450,3 +3450,18 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service-ets \
     android.hardware.biometrics.fingerprint@2.1-service-fpc \
     motorola.hardware.camera.desktop@2.0-service
+
+PRODUCT_PACKAGES += \
+    xpeng_odm_fastrpc_libadsp_default_listener \
+    xpeng_odm_fastrpc_libadsprpc \
+    xpeng_odm_fastrpc_libcdsp_default_listener \
+    xpeng_odm_fastrpc_libcdsprpc \
+    xpeng_odm_fastrpc_libsdsp_default_listener \
+    xpeng_odm_fastrpc_libsdsprpc
+
+PRODUCT_COPY_FILES += \
+    vendor/motorola/xpeng/proprietary/odm/firmware/a660_sqe.fw:$(TARGET_COPY_OUT_ODM)/firmware/a660_sqe.fw \
+    vendor/motorola/xpeng/proprietary/odm/firmware/tm_novatek_ts_fw.bin:$(TARGET_COPY_OUT_ODM)/firmware/tm_novatek_ts_fw.bin \
+    vendor/motorola/xpeng/proprietary/odm/firmware/tm_novatek_ts_mp.bin:$(TARGET_COPY_OUT_ODM)/firmware/tm_novatek_ts_mp.bin \
+    vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.rc \
+    vendor/motorola/xpeng/proprietary/odm/etc/init/init.xpeng66.gpu.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xpeng66.gpu.rc
