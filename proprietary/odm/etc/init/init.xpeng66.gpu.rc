@@ -1,0 +1,4 @@
+# XPENG 6.6 KGSL firmware.
+on post-fs
+    setprop ro.zygote.disable_gl_preload 1
+    mount none /odm/firmware/a660_sqe.fw /vendor/firmware_mnt/image/a660_sqe.fw bind
