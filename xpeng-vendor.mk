@@ -4322,6 +4322,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libOpenCL_adreno \
     libVkLayer_ADRENO_qprofiler \
+    libllvm-qgl \
     libadsprpc_odm_fastrpc \
     libcdsprpc_odm_fastrpc \
     libsdsprpc_odm_fastrpc \
