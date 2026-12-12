@@ -37,6 +37,8 @@ do
 	if ! ${MODPROBE} -b -s -d ${dir} -a ${first_module} > /dev/null ; then
 		continue
 	fi
+	# Ensure panel backlight prerequisites probe before msm_drm (matches custom softdep)
+	${MODPROBE} -b -s -d ${dir} -a qti-fixed-regulator msm_gpi i2c-msm-geni leds_aw99703 > /dev/null 2>&1
 	# load modules individually in case one of them fails to init
 	for module in ${other_modules}; do
 		( ${MODPROBE} -b -s -d ${dir} -a ${module} > /dev/null ) &
