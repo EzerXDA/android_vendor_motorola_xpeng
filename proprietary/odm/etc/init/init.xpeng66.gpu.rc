@@ -1,3 +1,0 @@
-# XPENG 6.6 KGSL firmware.
-on post-fs
-    mount none /odm/firmware/a660_sqe.fw /vendor/firmware_mnt/image/a660_sqe.fw bind

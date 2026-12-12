@@ -1,10 +1,1 @@
-#
-# Automatically generated file. DO NOT MODIFY
-#
-
-LOCAL_PATH := $(call my-dir)
-
-ifeq ($(TARGET_DEVICE),xpeng)
-
-
-endif
+# xpeng 6.6: radio/*.img firmware images are not added to the build.
