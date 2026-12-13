@@ -354,7 +354,6 @@ PRODUCT_PACKAGES += \
     libnetmgr \
     libqcci_legacy \
     libqcmaputils \
-    libqconfigclient \
     libqdi \
     libqdp \
     libqmi \
@@ -389,25 +388,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.qconfig@1.0 \
     vendor.qti.hardware.scve.objecttracker@1.0 \
     vendor.qti.hardware.scve.panorama@1.0 \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
-    vendor.qti.hardware.vpp@1.3 \
-    vendor.qti.hardware.vpp@2.0 \
     vendor.qti.memory.pasrmanager@1.0 \
     vendor.qti.memory.pasrmanager@1.1 \
     vendor.qti.qspmhal@1.0 \
     libadm \
-    libqc2vppfilter \
-    libqcodec2_base \
-    libqcodec2_basecodec \
-    libqcodec2_core \
-    libqcodec2_hooks \
-    libqcodec2_platform \
-    libqcodec2_utils \
-    libqcodec2_v4l2codec \
     libsmwrapper \
     libmmieffectswrapper \
     libspeakerbundle \
@@ -468,15 +454,10 @@ PRODUCT_PACKAGES += \
     libcvp_util \
     libcvpcpuRev_skel \
     libdataitems \
-    libdisp-aba \
-    libdisplayqos \
-    libdisplayskuutils \
     libdpmqmihal \
-    libdpps \
     libdrmfs \
     libdrmtime \
     libhdr_stub \
-    libhdr_tm \
     libhdrdynamic \
     libhdrdynamicootf \
     libizat_client_api \
@@ -514,16 +495,11 @@ PRODUCT_PACKAGES += \
     libqcrilNrQtiBus \
     libqcrilNrQtiMutex \
     libqcrildatactl \
-    libqdcm-mode-parser \
     libqisl \
     libqmimotext \
-    libqrtr \
-    libqrtrclient \
-    libqseed3 \
     libqsocket \
     libqtikeymaster4 \
     librcc \
-    librcmask \
     libril-db \
     libril-qc-ltedirectdisc \
     libril-qc-radioconfig \
@@ -531,17 +507,10 @@ PRODUCT_PACKAGES += \
     librilqmimiscservices \
     librilqmiservices \
     librpmb \
-    libsdm-color \
-    libsdm-colormgr-algo \
-    libsdm-diag \
-    libsdm-disp-vndapis \
-    libsdmextension \
     libsdsprpc \
     libsensorcal \
     libsensorslog \
     libsi \
-    libsnapdragoncolor-manager \
-    libsnapdragoncolor-qdcm \
     libsns_device_mode_stub \
     libsns_fastRPC_util \
     libsns_low_lat_stream_stub \
@@ -555,7 +524,6 @@ PRODUCT_PACKAGES += \
     libsubsystem_control \
     libsystem_health_mon \
     libtime_genoff \
-    libtinyxml2_1 \
     libtrustedapploader \
     libtzdrmgenprov \
     libwms \
@@ -567,13 +535,6 @@ PRODUCT_PACKAGES += \
     qcrild_libqcrilnrutils \
     qtiril-utils \
     qtiwakelock \
-    vendor.display.color@1.0 \
-    vendor.display.color@1.1 \
-    vendor.display.color@1.2 \
-    vendor.display.color@1.3 \
-    vendor.display.color@1.4 \
-    vendor.display.color@1.5 \
-    vendor.display.postproc@1.0 \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
     vendor.qti.data.factory@2.2 \
@@ -709,9 +670,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libvpp_ais_networks_so \
     vendor_lib_rfsa_adsp_libvpt_action_recognition_so \
     vendor_lib_rfsa_adsp_libworker_pool_so \
-    com.qualcomm.qti.ant@1.0 \
-    libmmosal \
-    libmmparser_lite \
     vendor.qti.diaghal@1.0 \
     com.qualcomm.qti.dpm.api@1.0 \
     lib-imsvideocodec \
@@ -792,7 +750,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.soter@1.0-service \
     vendor.qti.hardware.trustedui@1.0-service-qti \
     vendor.qti.hardware.tui_comm@1.0-service-qti \
-    vendor.qti.media.c2@1.0-service \
     ims_rtp_daemon \
     imsdaemon \
     init.kernel.post_boot-lahaina \
@@ -815,8 +772,6 @@ PRODUCT_PACKAGES += \
     pm-service \
     port-bridge \
     power_off_alarm \
-    ppd \
-    qdcmss \
     qmi_motext_hook \
     qmipriod \
     qrtr-cfg \
