@@ -656,7 +656,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm-V1.0-java \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     vendor.qti.diag.hal.service.xml \
-    vendor.qti.gnss@4.2-service.xml \
     adpl \
     adsprpcd \
     cdsprpcd \
@@ -687,7 +686,6 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors \
     init.qti.chg_policy \
     init.qti.kernel \
-    init.qti.media \
     init.qti.qcv \
     ks \
     loadalgo \
@@ -720,8 +718,6 @@ PRODUCT_PACKAGES += \
     dpmd
 
 PRODUCT_PACKAGES += \
-    system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
-    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
     vendor_bin_expat \
     vendor_lib_libEGL_adreno_so \
     vendor_lib_libGLESv2_adreno_so \
