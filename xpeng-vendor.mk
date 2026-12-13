@@ -774,7 +774,6 @@ PRODUCT_PACKAGES += \
     adsprpcd \
     cdsprpcd \
     cnd \
-    cnss-daemon \
     diag-router \
     dpmQmiMgr \
     dspservice \
@@ -784,9 +783,7 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.3-service.widevine \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.keymaster@4.1-service-qti \
-    qconfigservice \
     qcrilNrd \
-    vendor.display.color@1.0-service \
     vendor.qti.hardware.alarm@1.0-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.eid@1.0-service \
@@ -812,7 +809,6 @@ PRODUCT_PACKAGES += \
     lowi-server \
     mlid \
     motobox \
-    msm_irqbalance \
     netmgrd \
     pd-mapper \
     pm-proxy \
