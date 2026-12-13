@@ -330,7 +330,6 @@ PRODUCT_PACKAGES += \
     libconfigdb \
     libcvp2_1 \
     libcvp_common \
-    libdiag \
     libdsi_netctrl \
     libdsutils \
     libfastcvdsp_stub \
@@ -426,12 +425,6 @@ PRODUCT_PACKAGES += \
     lib-rtpcommon \
     lib-rtpcore \
     lib-rtpsl \
-    libGPQTEEC_vendor \
-    libGPTEE_vendor \
-    libGPreqcancel \
-    libGPreqcancel_svc \
-    libQSEEComAPI \
-    libQTEEConnector_vendor \
     libQnnHtp \
     libQnnHtpV68Stub \
     libTouchInputVM \
@@ -442,60 +435,40 @@ PRODUCT_PACKAGES += \
     libTrustedUIVM \
     libadropbox \
     libadsp_default_listener \
-    libaoa \
     libbt-hidlclient \
     libcacertclient \
-    libcdfw \
-    libcdfw_remote_api \
     libcne \
     libcneapiclient \
     libcneoplookup \
-    libcpion \
     libcvp_util \
     libcvpcpuRev_skel \
-    libdataitems \
     libdpmqmihal \
-    libdrmfs \
-    libdrmtime \
     libhdr_stub \
     libhdrdynamic \
     libhdrdynamicootf \
-    libizat_client_api \
-    libizat_core \
     libjnihelper \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    liblbs_core \
     libloadalgo_stub \
-    libloc_api_v02 \
-    libloc_api_wds \
-    liblocationservice \
-    liblocationservice_glue \
     liblog_vendor \
-    liblowi_client \
     liblqe \
     libmdmcutback \
-    libminkdescriptor \
-    libminksocket \
     libmotext_inf \
     libnetmgr_common \
     libnetmgr_nr_fusion \
     libnetmgr_rmnet_ext \
     libnlnetmgr \
-    libops \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
     libqcbor \
-    libqcc_file_agent \
     libqcrilNr \
     libqcrilNrFramework \
     libqcrilNrLogger \
     libqcrilNrQtiBus \
     libqcrilNrQtiMutex \
     libqcrildatactl \
-    libqisl \
     libqmimotext \
     libqsocket \
     libqtikeymaster4 \
@@ -506,7 +479,6 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmimiscservices \
     librilqmiservices \
-    librpmb \
     libsdsprpc \
     libsensorcal \
     libsensorslog \
@@ -520,16 +492,11 @@ PRODUCT_PACKAGES += \
     libspl \
     libssc \
     libssc_default_listener \
-    libssd \
     libsubsystem_control \
     libsystem_health_mon \
-    libtime_genoff \
-    libtrustedapploader \
-    libtzdrmgenprov \
     libwms \
     libwqe \
     libwvhidl \
-    libxtadapter \
     qcrilMarshal \
     qcril_client \
     qcrild_libqcrilnrutils \
@@ -541,16 +508,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factory@2.3 \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.slm@1.0 \
-    vendor.qti.gnss@1.0 \
-    vendor.qti.gnss@1.1 \
-    vendor.qti.gnss@1.2 \
-    vendor.qti.gnss@2.0 \
-    vendor.qti.gnss@2.1 \
-    vendor.qti.gnss@3.0 \
-    vendor.qti.gnss@4.0 \
-    vendor.qti.gnss@4.1 \
     vendor.qti.gnss@4.2-service \
-    vendor.qti.gnss@4.2 \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.cvp@1.0 \
@@ -567,9 +525,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.eid@1.0 \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.mwqemadapter@1.0 \
-    vendor.qti.hardware.qccsyshal@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
-    vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -670,61 +626,15 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libvpp_ais_networks_so \
     vendor_lib_rfsa_adsp_libvpt_action_recognition_so \
     vendor_lib_rfsa_adsp_libworker_pool_so \
-    vendor.qti.diaghal@1.0 \
-    com.qualcomm.qti.dpm.api@1.0 \
-    lib-imsvideocodec \
-    lib-imsvt \
-    lib-imsvtextutils \
-    lib-imsvtutils \
-    libdiag_system \
-    libdpmctmgr \
-    libdpmfdmgr \
-    libdpmframework \
-    libdpmtcm \
     libimscamera_jni \
-    libimsmedia_jni \
-    vendor.qti.ImsRtpService-V1-ndk \
-    vendor.qti.hardware.dpmservice@1.0 \
-    vendor.qti.imsrtpservice@3.0 \
-    vendor.qti.imsrtpservice@3.1 \
     CACertService \
     CneApp \
     IWlanService \
     TimeService \
-    uimgbaservice \
-    ImsRcsService \
     PowerOffAlarm \
-    QtiTelephony \
     QtiTelephonyService \
-    dpmserviceapp \
-    ims \
-    qcrilmsgtunnel \
-    tcmclient \
-    uimgbalibrary \
-    uimgbamanagerlibrary \
-    uimservicelibrary \
-    com.qti.dpmframework \
-    dpmapi \
     moto-telephony \
-    qcrilhook \
     vendor.qti.hardware.alarm-V1.0-java \
-    vendor.qti.ims.configservice-V1.0-java \
-    vendor.qti.ims.configservice-V1.1-java \
-    vendor.qti.ims.connection-V1.0-java \
-    vendor.qti.ims.connectionaidlservice-V1-java \
-    vendor.qti.ims.factory-V1.1-java \
-    vendor.qti.ims.factory-V2.0-java \
-    vendor.qti.ims.factory-V2.1-java \
-    vendor.qti.ims.factory-V2.2-java \
-    vendor.qti.ims.factoryaidlservice-V1-java \
-    vendor.qti.ims.rcssip-V1.0-java \
-    vendor.qti.ims.rcssip-V1.1-java \
-    vendor.qti.ims.rcssip-V1.2-java \
-    vendor.qti.ims.rcssipaidlservice-V1-java \
-    vendor.qti.ims.rcsuce-V1.0-java \
-    vendor.qti.ims.rcsuce-V1.1-java \
-    vendor.qti.ims.rcsuce-V1.2-java \
-    vendor.qti.ims.rcsuceaidlservice-V1-java \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     vendor.qti.diag.hal.service.xml \
     vendor.qti.gnss@4.2-service.xml \
@@ -762,9 +672,6 @@ PRODUCT_PACKAGES += \
     init.qti.qcv \
     ks \
     loadalgo \
-    loc_launcher \
-    lowi-server \
-    mlid \
     motobox \
     netmgrd \
     pd-mapper \
@@ -777,7 +684,6 @@ PRODUCT_PACKAGES += \
     qrtr-cfg \
     qrtr-lookup \
     qrtr-ns \
-    qseecomd \
     qti \
     qtigetprop \
     qtisetprop \
@@ -791,7 +697,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.soter@1.0-provision \
     vendor_modprobe \
     vppservice \
-    xtra-daemon \
     dpmd
 
 PRODUCT_PACKAGES += \
