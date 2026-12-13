@@ -330,6 +330,7 @@ PRODUCT_PACKAGES += \
     libconfigdb \
     libcvp2_1 \
     libcvp_common \
+    libdiag \
     libdsi_netctrl \
     libdsutils \
     libfastcvdsp_stub \
@@ -425,6 +426,12 @@ PRODUCT_PACKAGES += \
     lib-rtpcommon \
     lib-rtpcore \
     lib-rtpsl \
+    libGPQTEEC_vendor \
+    libGPTEE_vendor \
+    libGPreqcancel \
+    libGPreqcancel_svc \
+    libQSEEComAPI \
+    libQTEEConnector_vendor \
     libQnnHtp \
     libQnnHtpV68Stub \
     libTouchInputVM \
@@ -440,9 +447,12 @@ PRODUCT_PACKAGES += \
     libcne \
     libcneapiclient \
     libcneoplookup \
+    libcpion \
     libcvp_util \
     libcvpcpuRev_skel \
     libdpmqmihal \
+    libdrmfs \
+    libdrmtime \
     libhdr_stub \
     libhdrdynamic \
     libhdrdynamicootf \
@@ -454,11 +464,13 @@ PRODUCT_PACKAGES += \
     liblog_vendor \
     liblqe \
     libmdmcutback \
+    libminkdescriptor \
     libmotext_inf \
     libnetmgr_common \
     libnetmgr_nr_fusion \
     libnetmgr_rmnet_ext \
     libnlnetmgr \
+    libops \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
@@ -469,6 +481,7 @@ PRODUCT_PACKAGES += \
     libqcrilNrQtiBus \
     libqcrilNrQtiMutex \
     libqcrildatactl \
+    libqisl \
     libqmimotext \
     libqsocket \
     libqtikeymaster4 \
@@ -479,6 +492,7 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmimiscservices \
     librilqmiservices \
+    librpmb \
     libsdsprpc \
     libsensorcal \
     libsensorslog \
@@ -492,8 +506,12 @@ PRODUCT_PACKAGES += \
     libspl \
     libssc \
     libssc_default_listener \
+    libssd \
     libsubsystem_control \
     libsystem_health_mon \
+    libtime_genoff \
+    libtrustedapploader \
+    libtzdrmgenprov \
     libwms \
     libwqe \
     libwvhidl \
@@ -526,6 +544,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
+    vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -684,6 +703,7 @@ PRODUCT_PACKAGES += \
     qrtr-cfg \
     qrtr-lookup \
     qrtr-ns \
+    qseecomd \
     qti \
     qtigetprop \
     qtisetprop \
